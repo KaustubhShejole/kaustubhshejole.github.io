@@ -80,7 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 li.innerHTML = `
                     <b>${pub.title}</b><br>
                     ${authorsHTML}.<br>
-                    <span>${pub.venue}</span>${pub.year ? ` (${pub.year})` : ""}<br>
+                    <span>${pub.venue}</span>${pub.country_flag ? ` (${pub.country_flag})` : ""}${pub.year ? ` (${pub.year})` : ""}<br>
 
                     ${linksHTML}
 
