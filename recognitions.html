@@ -24,7 +24,7 @@
             Recognition Moments
         </h1>
 
-        <p class="text-gray-600 mt-2">
+        <p class="text-gray-600 mt-2" style="color: darkorange;">
             Memorable achievements and accolades
         </p>
 
@@ -64,7 +64,7 @@
                 if (moments.length === 0) {
 
                     gridContainer.innerHTML = `
-                        <p class="text-center text-gray-600">
+                        <p class="text-center text-gray-600" style="color: darkorange;">
                             No recognition moments found.
                         </p>
                     `;
@@ -123,6 +123,8 @@
 
                         paragraph.className =
                             "text-gray-700 text-sm leading-relaxed";
+                        
+                        paragraph.style.color = "darkorange";
 
                         paragraph.textContent =
                             moment["image description"] || "";
@@ -144,7 +146,7 @@
                 console.error("Error loading recognition moments:", error);
 
                 gridContainer.innerHTML = `
-                    <p class="text-center text-red-600">
+                    <p class="text-center text-red-600" style="color: darkorange;">
                         Error loading recognition moments.
                         Please try again later.
                     </p>

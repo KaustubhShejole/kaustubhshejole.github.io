@@ -9,6 +9,7 @@
       "Arpit Agarwal"
     ],
     "venue": "In Findings of the Association for Computational Linguistics: EACL 2027, Athens, Greece. Association for Computational Linguistics. March 9-14, 2027",
+    "country_flag": "🇬🇷",
     "year": 2027,
     "type": "findings",
     "paperLink": "",
@@ -25,6 +26,7 @@
       "Avishek Ghosh"
     ],
     "venue": "In Proceedings of the 42nd Annual Conference on Uncertainty in Artificial Intelligence, Amsterdam, Netherlands, August 17th - 21st, 2026",
+    "country_flag": "🇳🇱",
     "year": 2026,
     "type": "conference",
     "paperLink": "https://proceedings.mlr.press/v337/shejole26a.html",
@@ -44,6 +46,7 @@
       "Arpit Agarwal"
     ],
     "venue": "In Proceedings of the Forty-Third International Conference on Machine Learning (ICML 2026), Seoul, South Korea, July 6th - 11th, 2026",
+    "country_flag": "🇰🇷",
     "year": 2026,
     "type": "conference",
     "paperLink": "https://icml.cc/virtual/2026/poster/62728",
@@ -61,6 +64,7 @@
       "Pushpak Bhattacharyya"
     ],
     "venue": "In Findings of the Association for Computational Linguistics: ACL 2026, pages 1726-1747, San Diego, California, United States. Association for Computational Linguistics. July 2-7, 2026",
+    "country_flag": "🇺🇸",
     "year": 2026,
     "type": "findings",
     "paperLink": "https://aclanthology.org/2026.findings-acl.85/",
@@ -76,6 +80,7 @@
       "Pushpak Bhattacharyya"
     ],
     "venue": "In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 4029-4057, San Diego, California, United States. Association for Computational Linguistics. July 2-7, 2026",
+    "country_flag": "🇺🇸",
     "year": 2026,
     "type": "conference",
     "paperLink": "https://aclanthology.org/2026.acl-long.186/",
@@ -93,6 +98,7 @@
     "Pushpak Bhattacharyya"
   ],
   "venue": "In Proceedings for the Ninth Workshop on Technologies for Machine Translation of Low Resource Languages (LoResMT 2026) @ EACL 2026, Rabat, Morocco, March 24-29, 2026",
+  "country_flag": "🇲🇦",
   "githubLink": "https://github.com/KaustubhShejole/Viram_Marathi",
   "year": 2026,
   "type": "workshop",
@@ -110,6 +116,7 @@
       "Pushpak Bhattacharyya"
     ],
     "venue": "In Findings of the Association for Computational Linguistics: EMNLP 2025, Suzhou, China, November 4-9, 2025",
+    "country_flag": "🇨🇳",
     "year": 2025,
     "type": "findings",
     "paperLink": "https://aclanthology.org/2025.findings-emnlp.216",
