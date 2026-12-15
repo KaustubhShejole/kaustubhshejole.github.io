@@ -1,5 +1,17 @@
 [
   {
+    "id": "position_social_bias_low_resource_languages",
+    "title": "Position: Account for Confounding Factors Before Claiming Social Bias in Low-Resource Languages",
+    "authors": [
+      "Kaustubh Shivshankar Shejole"
+    ],
+    "venue": "Updated preprint to arrive soon.",
+    "paperLink": "https://openreview.net/forum?id=5hhILBN2uN",
+    "githubLink": "https://github.com/KaustubhShejole/social_bias_low_resource_languages",
+    "abstract": "Research on social bias has been increasingly moving beyond English. However, a methodological danger arises when benchmark behavior in a low-resource language is interpreted as evidence of social bias without first establishing that the model can reliably process the language and that the benchmark itself expresses the intended social construct as understood by the local people. We examine various works and demonstrate the need to account for potential confounding factors, whose omission could lead to incomplete findings, especially in low-resource languages. We argue that stronger evidence is required to distinguish normative social preferences from epistemic and computational failures in low-resource languages. We propose a linguistic taxonomy of false positives, a multidimensional Bias Validity Profile, and operational metrics to improve the reporting and analysis of social bias. We advocate moving beyond the mere translation and minimal adaptation of English benchmarks and guide future research toward assessing models' linguistic understanding, validating social contrasts linguistically and culturally, and determining whether observed preferences persist after controlling for non-social explanations.",
+    "showAbstract": true
+  },
+  {
     "id": "stereogen-eacl-2027",
     "title": "StereoGen: Analyzing the Ability of Stereotype and Anti-Stereotype Detectors to Generalize",
     "authors": [
@@ -13,6 +25,7 @@
     "year": 2027,
     "type": "findings",
     "paperLink": "",
+    "githubLink": "https://github.com/KaustubhShejole/StereoGen",
     "abstract": "Stereotypes are well known to shape expectations in ways that may adversely affect social target groups. This paper analyzes how well stereotype and anti-stereotype detectors generalize to unseen target groups, to gain insights about the presence of stereotypical associations in language models. To facilitate this study, we introduce <b><i>StereoGen</i></b>, a high-quality manually annotated benchmark containing 2217 stereotype and anti-stereotype instances concerning target groups not present in the existing <i>StereoDetect</i> benchmark. We find that decoder-only models and encoder-only models such as <code>deberta-v3-large</code> fine-tuned on <i>StereoDetect</i> exhibit substantial generalization on <i>StereoGen</i>, which is concerning. To explain our observations, we demonstrate that sentiment and lexical cues, attribute leakage, semantic similarity to the targets and sentences of the fine-tuning dataset have weak explanatory power for observed generalization, whereas model scale in parameters and peak probing accuracy exhibit a strong correlation with observed generalization. Prompting-based approaches perform comparatively worse on this detection task. <br> <b> Paper will be updated soon with the final version.</b>",
     "showAbstract": true
   },
